@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oven Story Pizza - Order Online | Zomato</title>
+    <meta name="description" content="Order delicious pizza online from Oven Story Pizza, Ludhiana. Check out the menu, reviews, and more.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <button class="mobile-menu-btn" aria-label="Menu" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="logo">zomato</h1>
+            </div>
+            <div class="nav-center">
+                <div class="search-bar">
+                    <div class="location-selector">
+                        <i class="fas fa-map-marker-alt text-primary"></i>
+                        <input type="text" value="Ludhiana" placeholder="Location" aria-label="Location">
+                        <i class="fas fa-caret-down"></i>
+                    </div>
+                    <div class="search-divider"></div>
+                    <div class="search-input">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search for restaurant, cuisine or a dish" aria-label="Search">
+                    </div>
+                </div>
+            </div>
+            <div class="nav-right" id="navLinks">
+                <a href="#" class="nav-link">Log in</a>
+                <a href="#" class="nav-link">Sign up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <h2 class="logo">zomato</h2>
+                <button class="close-menu-btn" id="closeMenuBtn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="mobile-menu-links">
+                <a href="#">Log in</a>
+                <a href="#">Sign up</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-image-container">
+                <img src="assets/hero_pizza.png" alt="Oven Story Pizza - Heart-shaped pizza" class="hero-image">
+                <div class="delivery-badge">Delivery only</div>
+            </div>
+        </section>
+
+        <!-- Restaurant Info Section -->
+        <section class="restaurant-info">
+            <div class="info-header">
+                <div class="info-left">
+                    <h1 class="restaurant-name">Oven Story Pizza</h1>
+                    <p class="cuisine-tags">Pizza, Italian, Pasta</p>
+                    <p class="address">G-10, 1st Floor, Gill Tower, Sarabha Nagar, Ludhiana</p>
+                    <p class="timing-info"><span class="text-primary">Open now</span> - 11am – 11pm (Today)</p>
+                </div>
+                <div class="info-right">
+                    <div class="ratings-container">
+                        <div class="rating-box dining-rating">
+                            <div class="rating-score bg-grey"><span>-</span> <i class="fas fa-star"></i></div>
+                            <div class="rating-text">
+                                <strong>0</strong>
+                                <span>Dining Ratings</span>
+                            </div>
+                        </div>
+                        <div class="rating-box delivery-rating">
+                            <div class="rating-score bg-green"><span>3.9</span> <i class="fas fa-star"></i></div>
+                            <div class="rating-text">
+                                <strong>1707</strong>
+                                <span>Delivery Ratings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-outline"><i class="fas fa-directions text-primary"></i> Direction</button>
+                <button class="btn btn-outline"><i class="fas fa-bookmark text-primary"></i> Bookmark</button>
+                <button class="btn btn-outline"><i class="fas fa-share text-primary"></i> Share</button>
+            </div>
+        </section>
+
+        <!-- Tabs Navigation -->
+        <nav class="tabs-nav">
+            <button class="tab-btn active" data-target="overview-tab">Overview</button>
+            <button class="tab-btn" data-target="order-tab">Order Online</button>
+            <button class="tab-btn" data-target="menu-tab">Menu</button>
+        </nav>
+
+        <div class="tab-content-container">
+            
+            <!-- Overview Tab -->
+            <section id="overview-tab" class="tab-pane active">
+                <div class="overview-layout">
+                    <div class="overview-left">
+                        <h2 class="section-title">About this place</h2>
+                        
+                        <div class="menu-preview-section">
+                            <h3 class="subsection-title">Menu</h3>
+                            <a href="#" class="menu-card" onclick="document.querySelector('.tab-btn[data-target=\'menu-tab\']').click(); return false;">
+                                <img src="assets/menu_preview.png" alt="Menu Preview">
+                                <div class="menu-overlay">See all menus</div>
+                            </a>
+                        </div>
+                        
+                        <div class="cuisines-section">
+                            <h3 class="subsection-title">Cuisines</h3>
+                            <div class="cuisine-badges">
+                                <span class="badge">Pizza</span>
+                                <span class="badge">Italian</span>
+                                <span class="badge">Pasta</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="overview-right">
+                        <div class="map-card shadow-sm">
+                            <h3 class="subsection-title">Call</h3>
+                            <p class="phone-number"><i class="fas fa-phone-alt text-primary"></i> +91 98765 43210</p>
+                            
+                            <h3 class="subsection-title mt-4">Direction</h3>
+                            <div class="map-image-container">
+                                <img src="assets/map_placeholder.png" alt="Map Location" class="map-image">
+                            </div>
+                            <p class="address-text">G-10, 1st Floor, Gill Tower, Sarabha Nagar, Ludhiana</p>
+                            <div class="map-actions">
+                                <button class="btn btn-outline btn-sm"><i class="far fa-copy"></i> Copy</button>
+                                <button class="btn btn-outline btn-sm"><i class="fas fa-directions text-primary"></i> Direction</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Order Online Tab -->
+            <section id="order-tab" class="tab-pane">
+                <div class="order-layout">
+                    <!-- Left Sidebar -->
+                    <aside class="category-sidebar">
+                        <ul class="category-list" id="categoryMenu">
+                            <li class="active"><a href="#cat-cheesy">Cheesy Pizza Mania</a></li>
+                            <li><a href="#cat-makhani">India's Magic Makhani Pizza</a></li>
+                            <li><a href="#cat-thincrust">Thin Crust Pizza</a></li>
+                            <li><a href="#cat-classic">Classic Italian Pizza</a></li>
+                            <li><a href="#cat-signature">Signature Italian Pizza</a></li>
+                            <li><a href="#cat-2xcheese">2X Cheese Pizza</a></li>
+                            <li><a href="#cat-garlicbread">Garlic Breads</a></li>
+                            <li><a href="#cat-wraps">Pizza Wraps Powered by Faasos</a></li>
+                            <li><a href="#cat-pastas">Pastas, Lasagnas & Quesadilla</a></li>
+                        </ul>
+                    </aside>
+
+                    <!-- Right Content -->
+                    <div class="food-items-content">
+                        <!-- Category Block 1 -->
+                        <div class="category-section" id="cat-cheesy">
+                            <h2 class="category-title">Cheesy Pizza Mania</h2>
+                            <div class="food-list">
+                                <!-- Item 1 -->
+                                <div class="food-card">
+                                    <div class="food-info">
+                                        <div class="veg-badge"><span class="veg-icon"></span></div>
+                                        <h3 class="food-title">3 Medium Veg Pizza</h3>
+                                        <div class="food-price">₹899</div>
+                                        <div class="food-description">
+                                            <span class="desc-text text-truncate">Save big with 3 medium veg pizzas of your choice. Perfect for a family gathering, featuring a delicious thick crust and loads of mozzarella cheese.</span>
+                                            <button class="read-more-btn">read more</button>
+                                        </div>
+                                    </div>
+                                    <div class="food-image-wrapper">
+                                        <img src="assets/pizza_item.png" alt="3 Medium Veg Pizza" class="food-image">
+                                        <button class="btn btn-add">ADD</button>
+                                    </div>
+                                </div>
+                                <!-- Item 2 -->
+                                <div class="food-card">
+                                    <div class="food-info">
+                                        <div class="veg-badge"><span class="veg-icon"></span></div>
+                                        <h3 class="food-title">Margherita Pizza</h3>
+                                        <div class="food-price">₹299</div>
+                                        <div class="food-description">
+                                            <span class="desc-text text-truncate">Classic delight with 100% real mozzarella cheese on a signature crust. Baked to golden perfection.</span>
+                                            <button class="read-more-btn">read more</button>
+                                        </div>
+                                    </div>
+                                    <div class="food-image-wrapper">
+                                        <img src="assets/pizza_item.png" alt="Margherita Pizza" class="food-image">
+                                        <button class="btn btn-add">ADD</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category Block 2 -->
+                        <div class="category-section" id="cat-makhani">
+                            <h2 class="category-title">India's Magic Makhani Pizza</h2>
+                            <div class="food-list">
+                                <div class="food-card">
+                                    <div class="food-info">
+                                        <div class="non-veg-badge"><span class="non-veg-icon"></span></div>
+                                        <h3 class="food-title">Chicken Tikka Makhani Pizza</h3>
+                                        <div class="food-price">₹459</div>
+                                        <div class="food-description">
+                                            <span class="desc-text text-truncate">Fusion at its finest. Tender chicken tikka chunks over a rich makhani gravy base topped generously with cheese and fresh coriander.</span>
+                                            <button class="read-more-btn">read more</button>
+                                        </div>
+                                    </div>
+                                    <div class="food-image-wrapper">
+                                        <img src="assets/pizza_item.png" alt="Chicken Tikka Makhani" class="food-image">
+                                        <button class="btn btn-add">ADD</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category Block 3 -->
+                        <div class="category-section" id="cat-thincrust">
+                            <h2 class="category-title">Thin Crust Pizza</h2>
+                            <div class="food-list">
+                                <div class="food-card">
+                                    <div class="food-info">
+                                        <div class="veg-badge"><span class="veg-icon"></span></div>
+                                        <h3 class="food-title">Farmhouse Thin Crust</h3>
+                                        <div class="food-price">₹399</div>
+                                        <div class="food-description">
+                                            <span class="desc-text text-truncate">Crisp capsicum, succulent mushrooms, and fresh tomatoes on our special thin crust base with a tangy sauce.</span>
+                                            <button class="read-more-btn">read more</button>
+                                        </div>
+                                    </div>
+                                    <div class="food-image-wrapper">
+                                        <img src="assets/pizza_item.png" alt="Farmhouse Thin Crust" class="food-image">
+                                        <button class="btn btn-add">ADD</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Added extra space so scrolling highlights properly -->
+                        <div style="height: 50vh;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Menu Tab -->
+            <section id="menu-tab" class="tab-pane">
+                <h2 class="section-title">Menu</h2>
+                <div class="menu-gallery">
+                    <div class="menu-img-item" style="cursor: pointer;">
+                        <img src="assets/menu_preview.png" alt="Menu Page 1" style="width: 100%; border-radius: 8px; border: 1px solid #e8ebe9;" class="shadow-sm">
+                        <p class="mt-2 text-center text-muted">Page 1</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Cart Floating Banner (Bonus) -->
+    <div class="cart-banner hidden" id="cartBanner">
+        <div class="cart-info">
+            <span id="cartCount">1 item</span> | <span id="cartTotal">₹299</span>
+        </div>
+        <button class="btn-continue">Continue <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
